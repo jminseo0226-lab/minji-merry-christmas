@@ -1,0 +1,6 @@
+{
+  "name": "민지 크리스마스 포토부스",
+  "description": "민지 전용 2026 크리스마스 포토부스 카드 웹사이트. 선물 상자 열기, 크리스마스 뽑기, 넌센스 퀴즈 5문제를 즐길 수 있습니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
